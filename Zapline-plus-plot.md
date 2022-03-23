@@ -2,7 +2,7 @@ In this article, we will describe the plot and how to analyze whether or not the
 
 These plots facilitate both, an understanding of the data set itself, as well as the functioning of the cleaning. Although the algorithm is adaptive in many ways and should work “as is,” it is naturally possible that the noise has properties that make cleaning with Zapline-plus difficult or impossible. Hence, these plots should always be inspected to determine if the cleaning was successful.
 
-The most important result to check is the ratio of line noise to surroundings of the cleaned data. This should be below 1.2, ideally close to 1.0. At the same time, the removed power below noise should be low.
+The most important result to check is the ratio of noise to surroundings of the cleaned data. This should be below 1.2, ideally close to 1.0. At the same time, the removed power below noise should be low.
 
 # Example plots
 
@@ -20,7 +20,7 @@ Example output plots produced by Zapline-plus for a 21 Hz noise of unknown ori
 
 # Interpretation
 
-The most important result to check is the ratio of line noise to surroundings of the cleaned data. This should be below 1.2, ideally close to 1.0. At the same time, the removed power below noise should be low. 
+The most important result to check is the ratio of noise to surroundings of the cleaned data. This should be below 1.2, ideally close to 1.0. At the same time, the removed power below noise should be low. 
 
 ### Detailed explanation of the plots
 
