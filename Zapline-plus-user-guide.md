@@ -3,7 +3,13 @@
 The package is completely standalone and has no dependencies. You can install it in two ways:
 
 1. Download the [latest release version](https://github.com/MariusKlug/zapline-plus/releases) and unzip it into your MATLAB path.
-2. If you use EEGLAB, you can directly go to the EEGLAB plugins manager and download it from there.
+2. If you use EEGLAB, you can instead directly go to the EEGLAB plugins manager and download it from there.
+
+# The algorithm
+
+The algorithm is explained in detail in our [paper](https://onlinelibrary.wiley.com/doi/10.1002/hbm.25832), this figure sums up the processing:
+
+![](https://github.com/MariusKlug/zapline-plus/blob/main/zapline-plus_algorithm.png)
 
 # Using the tool
 
