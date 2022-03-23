@@ -13,6 +13,8 @@ The algorithm is explained in detail in our [paper](https://onlinelibrary.wiley.
 
 # Using the tool
 
+It is recommended to use Zapline-plus on data sampled between 250 Hz and 512 Hz. It is also recommended to use Zapline-plus early in the processing, before average referencing and before removing bad channels, as it might recover data that would otherwise be lost. It has an internal check to be able to deal with flat channels.
+
 ## From the command line
 
 If you have your data in any data matrix in MATLAB you can process it with zapline-plus, as long as you also know the sampling rate. To do so, run this command (no need to transpose the data, this is done internally and the shape is preserved):
