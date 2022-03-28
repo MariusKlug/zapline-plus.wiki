@@ -13,7 +13,7 @@ The algorithm is explained in detail in our [paper](https://onlinelibrary.wiley.
 
 # Using the tool
 
-It is recommended to use Zapline-plus on data sampled between 250 Hz and 512 Hz. It is also recommended to use Zapline-plus early in the processing, before average referencing and before removing bad channels, as it might recover data that would otherwise be lost. It has an internal check to be able to deal with flat channels.
+It is recommended to use Zapline-plus on data sampled between 250 Hz and 512 Hz. It is also recommended to use Zapline-plus very early in the processing, ideally as the first step, before average referencing and before removing bad channels or samples, as it might recover data that would otherwise be lost. It has an internal check to be able to deal with flat channels.
 
 ## From the command line
 
